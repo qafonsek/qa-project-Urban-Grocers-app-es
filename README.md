@@ -1,19 +1,3 @@
-# Proyecto Urban Grocers 
-Con la información que compartiste, **ya tengo todos los datos necesarios para redactar el README**.
-
-Mi recomendación es que el README incluya estas secciones:
-
-1. Descripción del proyecto.
-2. Objetivo.
-3. Tecnologías utilizadas.
-4. Estructura del proyecto.
-5. Instalación.
-6. Ejecución de las pruebas.
-7. Casos de prueba implementados.
-8. Autor.
-
-Puedes copiar el siguiente contenido directamente en tu archivo `README.md`.
-
 # Proyecto para el Sprint 8: Automatización de pruebas para la creación de kits en Urban Grocers
 
 ## Descripción del proyecto
